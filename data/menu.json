@@ -134,53 +134,67 @@
 
   "lunch": [
     {
-      "name": "Picadillo with Chorizo",
+      "name": "Quesadilla",
       "price": "",
-      "allergens": ["G", "M"],
+      "allergens": ["L"],
       "description": {
-        "en": "Finnish beef and Spanish chorizo. Minced beef stew, tomato sauce, chorizo, potatoes, carrots, spices.",
-        "fi": "Suomalaista naudanlihaa ja espanjalaista chorizoa. Jauhelihamuhennos, tomaattikastike, chorizo, perunat, porkkanat, mausteet."
-      },
-      "image": "picadillo-with-chorizo.jpg"
-    },
-    {
-      "name": "Sea Bass in Mango Salsa",
-      "price": "",
-      "allergens": [],
-      "description": {
-        "en": "Crispy fried fish, creamy green salsa, mango pico de gallo, coriander, cherry tomatoes.",
-        "fi": "Rapeaksi paistettua kalaa, kermaista vihreää salsaa, mango-pico de galloa, korianteria, kirsikkatomaatteja."
-      },
-      "image": "sea-bass-in-mango-salsa.jpg"
-    },
-    {
-      "name": "Chicken Mole",
-      "price": "",
-      "allergens": [],
-      "description": {
-        "en": "Chicken and sweet potato in mole sauce. Mole contains dried chilies, tomato, onion, seeds, peanuts, chocolate and chicken broth.",
-        "fi": "Kanaa ja bataattia mole-kastikkeessa. Mole sisältää kuivattuja chilejä, tomaattia, sipulia, siemeniä, maapähkinöitä, suklaata ja kanalientä."
+        "en": "Wheat big quesadilla, cheese, cream fraiche, salad mix, mango pico, marinated onions. Choose: Chicken, Pork, Picadillo, Cauliflower (ask for vegan), Tofu (ask for vegan).",
+        "fi": "Iso vehnätortilla-quesadilla, juustoa, crème fraîchea, salaattisekoitusta, mangopicoa, marinoitua sipulia. Valitse täyte: kana, possu, picadillo, kukkakaali (kysy vegaanivaihtoehtoa), tofu (kysy vegaanivaihtoehtoa)."
       }
     },
     {
-      "name": "Pork in Chili Ancho Sauce",
+      "name": "Chilaquiles",
       "price": "",
-      "allergens": [],
+      "allergens": ["G", "L"],
       "description": {
-        "en": "Slow cooked pork, dried ancho chili sauce, coriander, marinated red onions.",
-        "fi": "Hitaasti kypsennettyä possua, kuivatusta anchochilistä valmistettua kastiketta, korianteria, marinoitua punasipulia."
-      },
-      "image": "pork-in-chili-ancho-lunch.jpg"
+        "en": "Our famous chilaquiles: beans and tortilla chips at the bottom, cheese and salsa verde on top. Salad mix, fresh cheese, marinated onions, coriander. You can choose the protein: Chicken, Pork, Picadillo, Cauliflower (ask for vegan), Tofu (ask for vegan).",
+        "fi": "Kuuluisat chilaquiles-annoksemme: pavut ja tortillalastut pohjalla, juustoa ja salsa verdeä päällä. Salaattisekoitusta, tuorejuustoa, marinoitua sipulia, korianteria. Voit valita proteiinin: kana, possu, picadillo, kukkakaali (kysy vegaanivaihtoehtoa), tofu (kysy vegaanivaihtoehtoa)."
+      }
     },
     {
-      "name": "Tofu in Salsa Roja",
+      "name": "Picadillo Tostadas",
       "price": "",
-      "allergens": [],
+      "allergens": ["G", "M"],
       "description": {
-        "en": "Tofu marinated in our special spices, chickpea salsa, cauliflower, red salsa, vegan sour crème, vegan cheese.",
-        "fi": "Erikoismausteillamme marinoitua tofua, kikhernesalsaa, kukkakaalia, punaista salsaa, vegaanista smetanaa, vegaanijuustoa."
-      },
-      "image": "tofu-in-salsa-roja.jpg"
+        "en": "Minced beef picadillo with potatoes, Mexican tomato salsa, fresh cheese and beans. House salad, cherry tomato pico de gallo.",
+        "fi": "Jauhelihapicadillo perunoiden, meksikolaisen tomaattisalsan, tuorejuuston ja papujen kanssa. Talon salaatti, kirsikkatomaatti-pico de gallo."
+      }
+    },
+    {
+      "name": "Chicken Enmoladas",
+      "price": "",
+      "allergens": ["M"],
+      "description": {
+        "en": "Chocolate, peanut, dried chili artisanal mole salsa, rice and beans. The plate comes with three rolled tacos with chicken inside. House salad, cherry tomato pico de gallo. Contains nuts.",
+        "fi": "Suklaasta, maapähkinästä ja kuivatuista chileistä valmistettua käsityömole-kastiketta, riisiä ja papuja. Annoksessa kolme rullattua tacoa, joiden sisällä kanaa. Talon salaatti, kirsikkatomaatti-pico de gallo. Sisältää pähkinää."
+      }
+    },
+    {
+      "name": "Fish and Chips with Mango Salsa",
+      "price": "",
+      "allergens": ["G", "L"],
+      "description": {
+        "en": "Sea bass and French fries, salsa verde as a base, mango pico de gallo.",
+        "fi": "Meriahventa ja ranskalaisia, salsa verde pohjalla, mango-pico de gallo."
+      }
+    },
+    {
+      "name": "Pork Pozole Rojo",
+      "price": "",
+      "allergens": ["G", "M"],
+      "description": {
+        "en": "Traditional pork soup based on ancho chili, hominy corn, cabbage, jalapeños, radish, coriander.",
+        "fi": "Perinteinen sianlihakeitto, jonka pohjana anchochili, hominy-maissi, kaali, jalapeñot, retiisi, korianteri."
+      }
+    },
+    {
+      "name": "Tofu Tortilla Soup",
+      "price": "",
+      "allergens": ["G", "M", "VEGAN"],
+      "description": {
+        "en": "Spicy tomato soup, tortilla chips, marinated tofu, avocado, vegan cheese, oat cream, coriander.",
+        "fi": "Tulista tomaattikeittoa, tortillalastuja, marinoitua tofua, avokadoa, vegaanijuustoa, kaurakermaa, korianteria."
+      }
     }
   ],
 
