@@ -1,13 +1,57 @@
 {
   "albums": [
     {
+      "slug": "01-summer",
+      "title": {
+        "en": "Summer",
+        "fi": "Kesä"
+      },
+      "count": 1,
+      "photos": [
+        {
+          "src": "/images/gallery/01-summer/dscf0146.jpg",
+          "thumb": "/images/gallery-thumbs/01-summer/dscf0146.jpg",
+          "w": 1500,
+          "h": 2000
+        }
+      ]
+    },
+    {
+      "slug": "02-special-events",
+      "title": {
+        "en": "Special Events",
+        "fi": "Tapahtumat"
+      },
+      "count": 1,
+      "photos": [
+        {
+          "src": "/images/gallery/02-special-events/dsc05606.jpg",
+          "thumb": "/images/gallery-thumbs/02-special-events/dsc05606.jpg",
+          "w": 1125,
+          "h": 2000
+        }
+      ]
+    },
+    {
       "slug": "03-the-room",
       "title": {
         "en": "The Room",
         "fi": "Tila"
       },
-      "count": 4,
+      "count": 6,
       "photos": [
+        {
+          "src": "/images/gallery/03-the-room/dsc05458.jpg",
+          "thumb": "/images/gallery-thumbs/03-the-room/dsc05458.jpg",
+          "w": 2000,
+          "h": 1125
+        },
+        {
+          "src": "/images/gallery/03-the-room/dsc05617.jpg",
+          "thumb": "/images/gallery-thumbs/03-the-room/dsc05617.jpg",
+          "w": 2000,
+          "h": 1125
+        },
         {
           "src": "/images/gallery/03-the-room/gallery-room-1.jpg",
           "thumb": "/images/gallery-thumbs/03-the-room/gallery-room-1.jpg",
@@ -40,8 +84,20 @@
         "en": "Food & Drinks",
         "fi": "Ruoka & juomat"
       },
-      "count": 7,
+      "count": 9,
       "photos": [
+        {
+          "src": "/images/gallery/04-food-and-drinks/dsc05453.jpg",
+          "thumb": "/images/gallery-thumbs/04-food-and-drinks/dsc05453.jpg",
+          "w": 2000,
+          "h": 1125
+        },
+        {
+          "src": "/images/gallery/04-food-and-drinks/dsc05573.jpg",
+          "thumb": "/images/gallery-thumbs/04-food-and-drinks/dsc05573.jpg",
+          "w": 1125,
+          "h": 2000
+        },
         {
           "src": "/images/gallery/04-food-and-drinks/frijoles-con-veneno.jpg",
           "thumb": "/images/gallery-thumbs/04-food-and-drinks/frijoles-con-veneno.jpg",
@@ -87,5 +143,5 @@
       ]
     }
   ],
-  "total": 11
+  "total": 17
 }
