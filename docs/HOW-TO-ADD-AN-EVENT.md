@@ -6,22 +6,22 @@ The website's events all live in one file: **`data/events.json`**. The site read
 
 ## Before you start: what the file looks like
 
-`data/events.json` is a list of events. Each event is one block between `{` and `}`, and the blocks are separated by commas. It looks like this (the real file currently has two events in it — a weekly one and a one-time one):
+`data/events.json` is a list of events. Each event is one block between `{` and `}`, and the blocks are separated by commas. It looks like this (one illustrative example — the real file's actual contents change over time as events come and go):
 
 ```json
 [
   {
-    "id": "karaoke-friday",
+    "id": "quiz-night",
     "type": "recurring",
-    "weekday": 5,
-    "startTime": "21:00",
-    "endTime": "01:30",
-    "title": { "en": "Karaoke night", "fi": "Karaokeilta" },
+    "weekday": 3,
+    "startTime": "19:00",
+    "endTime": "21:30",
+    "title": { "en": "Quiz night", "fi": "Tietovisailta" },
     "description": {
-      "en": "Grab the mic. Every Friday night, free entry.",
-      "fi": "Ota mikki käteen. Joka perjantai-ilta, vapaa pääsy."
+      "en": "Grab a team. Every Wednesday night, free entry.",
+      "fi": "Kokoa joukkue. Joka keskiviikkoilta, vapaa pääsy."
     },
-    "tag": { "en": "Every Friday", "fi": "Joka perjantai" },
+    "tag": { "en": "Every Wednesday", "fi": "Joka keskiviikko" },
     "price": { "en": "Free entry", "fi": "Vapaa pääsy" }
   }
 ]
@@ -102,7 +102,7 @@ Notice this example has **no `price`** — that's fine. Only include `price` if 
 | `description` | Yes | `{ "en": "...", "fi": "..." }` — one or two sentences about the event, in both languages. |
 | `tag` | Yes | `{ "en": "...", "fi": "..." }` — a short label shown on the card, e.g. `"Every Friday"` or `"Halloween"`. |
 | `price` | No | `{ "en": "...", "fi": "..." }` — only include this if there's a real price or entry note to show (e.g. `"Free entry"`, `"€10 cover"`). Leave the whole field out if there isn't one — don't write `"TBD"` or guess a number. |
-| `image` | No | A filename, e.g. `"karaoke.jpg"`. The actual photo needs to be uploaded to the `images/events/` folder (same "Add file → Upload files" steps as a gallery photo — see the main `README.md`'s "Adding gallery photos") with that exact filename. Leave this field out entirely if you don't have a photo yet. |
+| `image` | No | A filename, e.g. `"quiz-night.jpg"`. The actual photo needs to be uploaded to the `images/events/` folder (same "Add file → Upload files" steps as a gallery photo — see the main `README.md`'s "Adding gallery photos") with that exact filename. Leave this field out entirely if you don't have a photo yet. |
 
 ## A few important behaviors
 

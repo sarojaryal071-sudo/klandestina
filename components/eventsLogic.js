@@ -126,7 +126,7 @@ export function nextOccurrence(event, now = new Date()) {
   // Recurring: check yesterday's, today's, and the next 7 days' worth of
   // candidates for this weekday, and return the earliest one whose
   // window hasn't fully ended yet. Checking yesterday first is what
-  // catches "it's 00:40 Saturday, Friday's karaoke is still going".
+  // catches "it's 00:40 Saturday, Friday's late-running event is still going".
   for (let offset = -1; offset <= 7; offset++) {
     const { y, m, d } = addDays(nowParts.y, nowParts.m, nowParts.d, offset);
     const candidateWeekday = ((nowParts.weekday - 1 + offset) % 7 + 7) % 7 + 1;

@@ -282,12 +282,11 @@ function buildEventsHtml(dict, lang) {
 // schema.org Event, one per currently-upcoming occurrence — only the
 // fields events.json (or its own next-occurrence math) actually gives
 // us: no invented price, venue, or performer. "Free" is detected from
-// the EN price text containing the word "free" (exactly what the
-// karaoke seed event's "Free entry" is) rather than parsing arbitrary
-// currency strings into a number, which could invent a price that
-// isn't really there — an event with a real paid price just gets no
-// `offers` block at all rather than a guessed one. See
-// docs/HOW-TO-ADD-AN-EVENT.md.
+// the EN price text containing the word "free" (e.g. a "Free entry"
+// event) rather than parsing arbitrary currency strings into a number,
+// which could invent a price that isn't really there — an event with a
+// real paid price just gets no `offers` block at all rather than a
+// guessed one. See docs/HOW-TO-ADD-AN-EVENT.md.
 function buildEventJsonLd(dict, lang) {
   if (upcomingEvents.length === 0) return "";
 

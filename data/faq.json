@@ -38,8 +38,8 @@
     "id": "events",
     "question": { "en": "Do you have events?", "fi": "Onko teillä tapahtumia?" },
     "answer": {
-      "en": "Yes, every week. Friday is karaoke night with free entry. See What's on for the next events.",
-      "fi": "On, joka viikko. Perjantaisin on karaokeilta ja vapaa pääsy. Katso tulevat tapahtumat kohdasta Mitä on tulossa."
+      "en": "Yes. See What's on for upcoming events.",
+      "fi": "Kyllä. Katso tulevat tapahtumat kohdasta Mitä on tulossa."
     }
   },
   {
