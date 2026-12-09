@@ -10,7 +10,7 @@
 // two modals read as the same system rather than two different ones.
 
 import { renderPrice } from "./priceDisplay.js";
-import { dishImageSizeAttrs } from "./dishImageDims.js";
+import { DISH_IMAGE_DIMS, dishImageSizeAttrs } from "./dishImageDims.js";
 
 // Fallback copy for the no-photo/no-description states below — the
 // component itself doesn't know about i18n (same split footer.js/
@@ -197,12 +197,17 @@ function renderActivePhoto(modal) {
   const { file, caption } = activePhotos[activeIndex];
   const multi = activePhotos.length > 1;
 
-  photoWrap.className = "item-modal-photo";
+  // Landscape-ish photos (close to or wider than the 4:3 box) fill it as
+  // before, with no blurred backdrop; only taller photos (bottles) get the
+  // whole-photo-over-blur treatment so nothing important is cropped.
+  const dims = DISH_IMAGE_DIMS[file];
+  const fills = dims && dims.w / dims.h >= 1.2;
+  photoWrap.className = fills ? "item-modal-photo item-modal-photo--fill" : "item-modal-photo";
   photoWrap.innerHTML = `
-    <img class="item-modal-photo-bg" src="/images/dishes/${file}" alt="" aria-hidden="true" loading="lazy">
+    ${fills ? "" : `<img class="item-modal-photo-bg" src="/images/dishes/${file}" alt="" aria-hidden="true" loading="lazy">`}
     <img
       class="item-modal-photo-main" src="/images/dishes/${file}" alt="${itemName}" loading="lazy"${dishImageSizeAttrs(file)}
-      onerror="var w=this.parentElement; w.classList.add('item-modal-photo--empty'); w.querySelector('.item-modal-photo-bg').remove(); this.remove();"
+      onerror="var w=this.parentElement; w.classList.add('item-modal-photo--empty'); var b=w.querySelector('.item-modal-photo-bg'); if (b) b.remove(); this.remove();"
     >
     ${
       multi

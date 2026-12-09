@@ -1977,6 +1977,7 @@ section { position: relative; padding: 130px 56px; }
    up so the blur's soft edges fall outside the clipped box. */
 .item-modal-photo .item-modal-photo-bg { filter: blur(24px) brightness(0.7); transform: scale(1.2); }
 .item-modal-photo .item-modal-photo-main { object-fit: contain; z-index: 1; }
+.item-modal-photo--fill .item-modal-photo-main { object-fit: cover; }
 /* No photo at all for this item — a small stylized strip using the site's
    own accent-glow technique (.menu-photo-ambient/.section-ambient use the
    same radial-gradient pair elsewhere) instead of either a broken-image
