@@ -508,6 +508,16 @@
       "price": "€9"
     },
     {
+      "name": "Modelo Especial Caguama (1 L)",
+      "allergens": [],
+      "description": {
+        "en": "Big bottle, perfect to share. 4.5% ABV",
+        "fi": "Iso pullo jaettavaksi. 4,5 % alk."
+      },
+      "price": "€23",
+      "image": "modelo-especial-caguama.jpg"
+    },
+    {
       "name": "Pacifico",
       "allergens": [],
       "description": {
@@ -517,11 +527,30 @@
       "price": "€9.5"
     },
     {
+      "name": "Pacífico Caguama (940 ml)",
+      "allergens": [],
+      "description": {
+        "en": "Big bottle, perfect to share. 4.5% ABV",
+        "fi": "Iso pullo jaettavaksi. 4,5 % alk."
+      },
+      "price": "€21",
+      "image": "pacifico-caguama.jpg"
+    },
+    {
       "name": "Corona 0%",
       "allergens": [],
       "description": {
         "en": "",
         "fi": ""
+      },
+      "price": "€7"
+    },
+    {
+      "name": "Budvar 0%",
+      "allergens": [],
+      "description": {
+        "en": "Alcohol-free Czech lager",
+        "fi": "Alkoholiton tšekkiläinen lager"
       },
       "price": "€7"
     }
@@ -645,23 +674,28 @@
   "wine": [
     {
       "name": "Quadis",
-      "price": { "glass12": 11, "glass16": 15, "glass24": 21, "bottle": 56 }
+      "price": { "glass12": 11, "glass16": 15, "glass24": 21, "bottle": 56 },
+      "image": "quadis.jpg"
     },
     {
       "name": "Le Pompon Côte du Rhône",
-      "price": { "glass12": 8, "glass16": 12, "glass24": 15, "bottle": 43 }
+      "price": { "glass12": 8, "glass16": 12, "glass24": 15, "bottle": 43 },
+      "image": "le-pompon.jpg"
     },
     {
       "name": "Montesierra Verdejo Blanco",
-      "price": { "glass12": 8, "glass16": 11, "glass24": 15, "bottle": 39 }
+      "price": { "glass12": 8, "glass16": 11, "glass24": 15, "bottle": 39 },
+      "image": "montesierra-verdejo.jpg"
     },
     {
       "name": "Weingut Riesling",
-      "price": { "glass12": 10, "glass16": 14, "glass24": 20, "bottle": 55 }
+      "price": { "glass12": 10, "glass16": 14, "glass24": 20, "bottle": 55 },
+      "image": "steitz-riesling.jpg"
     },
     {
       "name": "House Sparkling Wine",
-      "price": { "glass12": 10, "glass16": null, "glass24": null, "bottle": 36 }
+      "price": { "glass12": 10, "glass16": null, "glass24": null, "bottle": 36 },
+      "image": "oriol-rossell-cava.jpg"
     },
     {
       "name": "Txakoli Rosé Wine",
