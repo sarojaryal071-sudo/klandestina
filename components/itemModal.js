@@ -199,9 +199,10 @@ function renderActivePhoto(modal) {
 
   photoWrap.className = "item-modal-photo";
   photoWrap.innerHTML = `
+    <img class="item-modal-photo-bg" src="/images/dishes/${file}" alt="" aria-hidden="true" loading="lazy">
     <img
-      src="/images/dishes/${file}" alt="${itemName}" loading="lazy"${dishImageSizeAttrs(file)}
-      onerror="this.parentElement.classList.add('item-modal-photo--empty'); this.remove();"
+      class="item-modal-photo-main" src="/images/dishes/${file}" alt="${itemName}" loading="lazy"${dishImageSizeAttrs(file)}
+      onerror="var w=this.parentElement; w.classList.add('item-modal-photo--empty'); w.querySelector('.item-modal-photo-bg').remove(); this.remove();"
     >
     ${
       multi
@@ -267,7 +268,9 @@ export function openItemModal(item, openedFrom) {
 
   triggerEl = openedFrom || null;
 
-  modal.querySelector("#item-modal-title").textContent = item.name;
+  // Non-breaking space inside a trailing "(1 L)" / "(940 ml)" so the unit
+  // can't wrap onto a line of its own; display only, menu data untouched.
+  modal.querySelector("#item-modal-title").textContent = item.name.replace(/\((\d[\d.,]*) (L|ml|cl)\)/g, "($1\u00A0$2)");
 
   const tagEl = modal.querySelector("#item-modal-tag");
   const allergenLabel = item.allergens && item.allergens.length ? item.allergens.join(" · ") : "";

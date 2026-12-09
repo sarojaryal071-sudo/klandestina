@@ -1971,6 +1971,12 @@ section { position: relative; padding: 130px 56px; }
 
 .item-modal-photo { position: relative; width: 100%; aspect-ratio: 4 / 3; overflow: hidden; background: var(--surface); }
 .item-modal-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+/* The whole photo is shown (contain) so tall bottle shots aren't cropped to
+   a landscape slice; the empty space is filled by a decorative, blurred and
+   darkened copy of the same file (same src, so no extra download), scaled
+   up so the blur's soft edges fall outside the clipped box. */
+.item-modal-photo .item-modal-photo-bg { filter: blur(24px) brightness(0.7); transform: scale(1.2); }
+.item-modal-photo .item-modal-photo-main { object-fit: contain; z-index: 1; }
 /* No photo at all for this item — a small stylized strip using the site's
    own accent-glow technique (.menu-photo-ambient/.section-ambient use the
    same radial-gradient pair elsewhere) instead of either a broken-image
@@ -2054,7 +2060,7 @@ section { position: relative; padding: 130px 56px; }
 
 .item-modal-body { padding: 30px 34px 36px; }
 .item-modal-top { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 4px; }
-.item-modal-card h3 { font-size: 32px; margin: 0; }
+.item-modal-card h3 { font-size: 32px; margin: 0; text-wrap: balance; }
 .item-modal-desc { color: color-mix(in srgb, var(--ink) 55%, transparent); font-size: 16px; line-height: 1.6; margin: 14px 0 0; }
 .item-modal-desc--fallback { font-style: italic; color: color-mix(in srgb, var(--ink) 40%, transparent); }
 #item-modal-price .menu-item-price { margin-top: 20px; font-size: 28px; }
